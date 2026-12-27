@@ -1,0 +1,26 @@
+{
+  "Servers": [
+    "192.168.1.10",
+    "192.168.1.11"
+  ],
+  "SshUser": "Administrator",
+  "LogRetentionDays": 14,
+  "Notifications": {
+    "Synapse": {
+      "Enabled": true,
+      "HomeserverUrl": "https://example.com",
+      "RoomId": "!AbCdEfGhIjKlMnOpQr:example.com",
+      "AccessToken": "syt_ваш_токен_бота_или_аккаунта"
+    },
+    "Email": {
+      "Enabled": false,
+      "SmtpServer": "https://example.com",
+      "Port": 587,
+      "UseSsl": true,
+      "Username": "alerts@example.com",
+      "Password": "ваш_пароль_или_пароль_приложения",
+      "From": "alerts@example.com",
+      "To": "admin@example.com"
+    }
+  }
+}
